@@ -1,0 +1,40 @@
+{
+	"name": "tldraw-branching-chat",
+	"private": true,
+	"version": "0.0.0",
+	"author": {
+		"name": "tldraw GB Ltd.",
+		"email": "hello@tldraw.com"
+	},
+	"homepage": "https://tldraw.dev",
+	"license": "MIT",
+	"type": "module",
+	"scripts": {
+		"build": "tsc && vite build",
+		"dev": "vite",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"@ai-sdk/openai": "0.0.72",
+		"@cloudflare/vite-plugin": "^1.13.2",
+		"ai": "3.4.33",
+		"classnames": "^2.5.1",
+		"itty-router": "^5.0.18",
+		"openai": "^6.33.0",
+		"radix-ui": "^1.4.2",
+		"react": "^19.2.1",
+		"react-dom": "^19.2.1",
+		"react-markdown": "^10.1.0",
+		"tldraw": "^4.5.4",
+		"wrangler": "^4.67.0",
+		"zod": "^4.1.8"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "^4.20250913.0",
+		"@types/react": "^19.2.7",
+		"@types/react-dom": "^19.2.3",
+		"@vitejs/plugin-react-swc": "^3.10.2",
+		"typescript": "^5.8.3",
+		"vite": "^7.0.1"
+	}
+}
